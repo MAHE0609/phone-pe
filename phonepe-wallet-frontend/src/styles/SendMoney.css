@@ -1,0 +1,181 @@
+.send-money-container {
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.send-money-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 106, 0, 0.12);
+}
+
+.send-money-card h2 {
+  text-align: center;
+  color: #ff6a00;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  font-weight: 900;
+}
+
+.balance-info {
+  background: #fff3e6;
+  border-left: 5px solid #ff6a00;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.balance-info p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+  color: #444;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.85rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  background: #fffaf5;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ff6a00;
+  box-shadow: 0 0 0 4px rgba(255, 106, 0, 0.15);
+}
+
+.form-group input.readonly {
+  background: #f3f3f3;
+  cursor: not-allowed;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.9rem;
+  background: linear-gradient(135deg, #ff6a00 0%, #ff9800 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255, 106, 0, 0.35);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.confirmation-modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  max-width: 420px;
+  width: 92%;
+  border: 1px solid rgba(255, 106, 0, 0.2);
+}
+
+.confirmation-modal h3 {
+  text-align: center;
+  color: #ff6a00;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+
+.confirm-details {
+  background: #fffaf5;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(255, 106, 0, 0.15);
+}
+
+.confirm-details p {
+  margin: 0.5rem 0;
+  color: #444;
+  font-weight: 600;
+}
+
+.confirm-details strong {
+  color: #ff6a00;
+}
+
+.confirm-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.cancel-btn,
+.confirm-btn {
+  flex: 1;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.cancel-btn {
+  background: #eee;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #ddd;
+}
+
+.confirm-btn {
+  background: #ff6a00;
+  color: white;
+}
+
+.confirm-btn:hover:not(:disabled) {
+  background: #ff9800;
+}
+
+.confirm-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
